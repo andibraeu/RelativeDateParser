@@ -401,16 +401,16 @@
         },
         {
             "name": "symfony/config",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/config.git",
-                "reference": "cb973a5d1cd5d64f38694d019d73a1b18765ff1e"
+                "reference": "94a8cf1d6a0dbf5cbea62eec00a63a5ca66b4eca"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/config/zipball/cb973a5d1cd5d64f38694d019d73a1b18765ff1e",
-                "reference": "cb973a5d1cd5d64f38694d019d73a1b18765ff1e",
+                "url": "https://api.github.com/repos/symfony/config/zipball/94a8cf1d6a0dbf5cbea62eec00a63a5ca66b4eca",
+                "reference": "94a8cf1d6a0dbf5cbea62eec00a63a5ca66b4eca",
                 "shasum": ""
             },
             "require": {
@@ -455,7 +455,7 @@
             "description": "Helps you find, load, combine, autofill and validate configuration values of any kind",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/config/tree/v8.2.2"
+                "source": "https://github.com/symfony/config/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -475,8 +475,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T15:38:30+00:00",
-            "published-time": "2026-12-16T08:39:02+00:00"
+            "time": "2026-12-29T16:15:09+00:00",
+            "published-time": "2026-12-30T11:10:45+00:00"
         },
         {
             "name": "symfony/dependency-injection",
@@ -1026,16 +1026,16 @@
         },
         {
             "name": "symfony/framework-bundle",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/framework-bundle.git",
-                "reference": "7edb6bae60b02210cef78d86ca72ed18730769ba"
+                "reference": "be24d6880440357f53cffe02df39dc891324b343"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/framework-bundle/zipball/7edb6bae60b02210cef78d86ca72ed18730769ba",
-                "reference": "7edb6bae60b02210cef78d86ca72ed18730769ba",
+                "url": "https://api.github.com/repos/symfony/framework-bundle/zipball/be24d6880440357f53cffe02df39dc891324b343",
+                "reference": "be24d6880440357f53cffe02df39dc891324b343",
                 "shasum": ""
             },
             "require": {
@@ -1169,7 +1169,7 @@
             "description": "Provides a tight integration between Symfony components and the Symfony full-stack framework",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/framework-bundle/tree/v8.2.2"
+                "source": "https://github.com/symfony/framework-bundle/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -1189,8 +1189,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T06:26:10+00:00",
-            "published-time": "2026-12-16T08:38:34+00:00"
+            "time": "2026-12-29T09:13:00+00:00",
+            "published-time": "2026-12-30T11:11:29+00:00"
         },
         {
             "name": "symfony/http-foundation",
@@ -2004,16 +2004,16 @@
         },
         {
             "name": "symfony/translation",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/translation.git",
-                "reference": "54f1854785d1530bc925058d8e34f424bc53fded"
+                "reference": "4d9794b72c7e1c069e44af642083b8b3ada141ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/translation/zipball/54f1854785d1530bc925058d8e34f424bc53fded",
-                "reference": "54f1854785d1530bc925058d8e34f424bc53fded",
+                "url": "https://api.github.com/repos/symfony/translation/zipball/4d9794b72c7e1c069e44af642083b8b3ada141ea",
+                "reference": "4d9794b72c7e1c069e44af642083b8b3ada141ea",
                 "shasum": ""
             },
             "require": {
@@ -2079,7 +2079,7 @@
             "description": "Provides tools to internationalize your application",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/translation/tree/v8.2.2"
+                "source": "https://github.com/symfony/translation/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -2099,8 +2099,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T16:58:10+00:00",
-            "published-time": "2026-12-16T08:38:18+00:00"
+            "time": "2026-12-30T09:06:56+00:00",
+            "published-time": "2026-12-30T11:11:05+00:00"
         },
         {
             "name": "symfony/translation-contracts",
